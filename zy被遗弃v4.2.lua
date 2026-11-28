@@ -20970,7 +20970,7 @@ end)
 -- Obsidian window + feature activation + full UI wiring
 -- ============================================================
 Window = windUI:CreateWindow({
-    Title = "TURNsaken",
+    Title = "ZY被遗弃",
     Footer = "V4.2",
     Size = UDim2.fromOffset(860, 580),
     Font = Enum.Font.Gotham,
@@ -21046,17 +21046,17 @@ local TabConfig = Window:AddTab("Config", "save")
 -- ---------------- Home ----------------
 do
     local b = TabHome:AddLeftGroupbox("Welcome", "info")
-    b:AddLabel("TURNsaken V1 (自动格挡版)", true)
+    b:AddLabel("ZY被遗弃 V1 (自动格挡版)", true)
     b:AddLabel("菜单键: K  |  自动格挡快捷键: F1", false)
-    b:AddLabel("密钥门: 首次进入输入 TURNsakenV3", false)
+    b:AddLabel("密钥门: 首次进入输入 zyNB", false)
     b:AddLabel("本版已切换到 Obsidian 黑曜石 UI", false)
     b:AddDivider()
-    b:AddButton({Text = "Copy Discord (复制DC链接)", Func = function()
-        local url = "https://discord.gg/TmaeBq6a7"
+    b:AddButton({Text = "Copy Log rolling (复制滚木)", Func = function()
+        local url = "滚木"
         local done = false
         if setclipboard then pcall(setclipboard, url) done = true end
         if not done and toclipboard then pcall(toclipboard, url) end
-        pcall(function() notify("TURNsaken", "Discord link copied (链接已复制)") end)
+        pcall(function() notify("zy", " link copied (棍木已复制)") end)
     end})
 end
 
